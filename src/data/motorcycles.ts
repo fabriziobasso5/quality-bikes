@@ -106,14 +106,17 @@ export function galleryPaths(moto: Motorcycle, colorwayId?: string): string[] {
   return [...(lead ? [lead] : []), ...motoPhotoPaths(moto, colorwayId)];
 }
 
-// Nov. 2026: se suma la Suzuki V-Strom 250 SX 0 km y la DS 900X 0 km queda
-// solo en Gris Verde. 14 nov 2026: se vendió la DS 900X Black Knight 2025
+// Nov. 2026: se suma la Suzuki V-Strom 250 SX 0 km. La DS 900X 0 km pasa a
+// “próximo arribo” tras venderse la unidad. 14 nov 2026: se vendió la DS 900X Black Knight 2025
 // usada; su ficha redirige al inventario (vercel.json) y sus fotos quedan en
 // _archivo/vendidas/voge-ds900x-usada/.
-// Inventario 2026-10-13: unidades físicas en showroom (Kawasaki KLR 650 ABS,
-// Ducati Monster, Ducati Multistrada V2 S, BMW F 800 GS, Yamaha WR450F
-// Supermotard, Voge DS 900X, DS 900X Black Knight 2025 usada, DS 300X, CU 250
-// y CU 625). De próximo arribo: Kawasaki KLE 500 SE ABS, Voge DS 800X Rally,
+// Inventario 2026-11: se agregan la BMW F 800 GS 2015 y la Yamaha Super Ténéré
+// 1200 2024 con fotos reales. La Voge DS 900X pasa a próximo arribo tras venderse
+// la unidad. Se retira la Yamaha WR450F Supermotard.
+// Inventario: unidades físicas en showroom (Kawasaki KLR 650 ABS, Ducati
+// Monster, Ducati Multistrada V2 S, BMW F 800 GS 2009 y 2015, Yamaha Super
+// Ténéré 1200, Voge DS 300X, CU 250 y CU 625). De próximo arribo: Kawasaki
+// KLE 500 SE ABS, Voge DS 900X, DS 800X Rally,
 // DS 625X, DS 525X y SR 450X. Se retiraron Kymco, los scooters Voge SR3/SR4,
 // la BMW G 310 GS y la Ducati Multistrada V4 S. El precio nunca se muestra
 // (decisión de negocio): "consultar disponibilidad y precio" fuerza contacto
@@ -260,30 +263,49 @@ export const motorcycles: Motorcycle[] = [
     photoCount: 12,
   },
   {
-    // Yamaha WR450F 2015 convertida a supermotard (rines y cauchos de asfalto).
-    // Datos de la ficha oficial Yamaha 2015: monocilíndrico de 449 cc, 5 válvulas
-    // de titanio, inyección y caja de 5 marchas. Yamaha no publica la potencia,
-    // y la altura de asiento y el peso de fábrica no aplican tras la conversión,
-    // así que esos tres datos quedan vacíos en vez de inventarse.
-    slug: "yamaha-wr450f-supermotard",
-    brand: "Yamaha",
-    model: "WR450F Supermotard",
+    // BMW Motorrad F 800 GS 2015: 798 cc, 85 hp a 7.500 rpm, 83 Nm a 5.750 rpm,
+    // caja de 6 velocidades y altura de asiento de 880 mm según BMW Motorrad.
+    // Peso y kilometraje de esta unidad no publicados en los materiales disponibles.
+    slug: "bmw-f-800-gs-2015",
+    brand: "BMW",
+    model: "F 800 GS",
     year: 2015,
-    cc: 449,
-    category: "supermotard",
+    cc: 798,
+    category: "adventure",
     condition: "seminueva",
     availability: "en-stock",
     featured: true,
-    summary: "Una WR450F convertida a supermotard: el monocilíndrico de 449 cc de la enduro de competencia de Yamaha, ahora sobre rines y cauchos de asfalto para curvas, ciudad y circuito.",
+    summary: "BMW F 800 GS 2015 con motor bicilíndrico de 798 cc, caja de seis velocidades y fotos reales de la unidad.",
     highlights: [
-      "Monocilíndrico de 449 cc DOHC con 5 válvulas de titanio e inyección electrónica",
-      "Convertida a supermotard: rines y cauchos de asfalto en las dos ruedas",
-      "Caja de 5 marchas de relación ancha y embrague multidisco en baño de aceite",
+      "Motor bicilíndrico de 798 cc con 85 hp a 7.500 rpm y 83 Nm a 5.750 rpm",
+      "Caja de cambios de seis velocidades y tracción final por cadena",
+      "Rueda delantera de 21 pulgadas y altura de asiento de 880 mm",
     ],
-    specs: { power: "—", transmission: "Sincrónica", gears: "5", cylinders: "1 cilindro", color: "Azul y blanco" },
+    specs: { power: "85 hp", transmission: "Sincrónica", gears: "6", cylinders: "2 cilindros (paralelo)", color: "Negro, blanco y rojo", seatHeight: "880 mm" },
     photoCount: 10,
   },
   {
+    // Yamaha Super Ténéré ES 2024: especificaciones de Yamaha Motorsports.
+    // Yamaha no publica potencia máxima en su ficha oficial consultada.
+    slug: "yamaha-super-tenere-1200",
+    brand: "Yamaha",
+    model: "Super Ténéré 1200",
+    year: 2024,
+    cc: 1199,
+    category: "adventure",
+    condition: "seminueva",
+    availability: "en-stock",
+    featured: true,
+    summary: "Adventure de gran cilindrada con motor bicilíndrico de 1.199 cc, transmisión de seis velocidades y transmisión final por eje.",
+    highlights: [
+      "Motor bicilíndrico de 1.199 cc, refrigerado por líquido, DOHC y ocho válvulas",
+      "Transmisión de seis velocidades y transmisión final por eje",
+      "Suspensión electrónica y frenos con ABS y sistema de frenado unificado",
+      "Altura de asiento de 846 o 871 mm y peso húmedo de 265 kg",
+    ],
+    specs: { power: "—", transmission: "Sincrónica", gears: "6", cylinders: "2 cilindros (paralelo)", color: "Gris oscuro y rojo", seatHeight: "846 / 871 mm", weight: "265 kg" },
+    photoCount: 11,
+  },
     // 0 km 2027 en el showroom, en negro (fotos reales del 23 oct 2026) y en
     // azul. Portadas de las dos: fotos de perfil sobre blanco de la carpeta
     // del cliente (IMG_1098.PNG negra, IMG_1101.PNG azul). Datos de la ficha
@@ -292,6 +314,7 @@ export const motorcycles: Motorcycle[] = [
     // 19 kW (26 PS ≈ 25,5 hp) a 9.300 rpm, 22 Nm a 7.300 rpm, 6 marchas,
     // asiento a 835 mm, 164 kg en orden de marcha, tanque de 12 L, ruedas
     // 19"/17" y ABS de serie.
+  {
     slug: "suzuki-v-strom-250-sx",
     brand: "Suzuki",
     model: "V-Strom 250 SX",
@@ -337,7 +360,7 @@ export const motorcycles: Motorcycle[] = [
     cc: 895,
     category: "dual-sport",
     condition: "0km",
-    availability: "en-stock",
+    availability: "proximo-arribo",
     featured: true,
     summary: "Utiliza el motor 895cc fabricado por Loncin, la misma planta que provee el motor del BMW F 900 GS — mismo bloque, tornillería BMW-compatible, a un precio muy inferior.",
     highlights: [

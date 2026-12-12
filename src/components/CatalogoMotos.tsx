@@ -52,11 +52,13 @@ function Chip({
   onClick,
   children,
   logo,
+  logoAlt,
 }: {
   active: boolean;
   onClick: () => void;
   children: React.ReactNode;
   logo?: string;
+  logoAlt?: string;
 }) {
   return (
     <button
@@ -75,7 +77,7 @@ function Chip({
           activo (azul marino), aunque el logo sea negro. */}
       {logo && (
         <span className="relative h-6 w-6 shrink-0 overflow-hidden rounded-full bg-white">
-          <Foto src={logo} alt="" fill sizes="24px" className="object-contain p-[3px]" />
+          <Foto src={logo} alt={logoAlt ?? ""} fill sizes="24px" className="object-contain p-[3px]" />
         </span>
       )}
       {children}
@@ -257,7 +259,7 @@ export default function CatalogoMotos({
           </Chip>
           <Separador label="Marca" />
           {marcas.map((b) => (
-            <Chip key={b} logo={LOGOS[b]} active={marca === b} onClick={() => setMarca(marca === b ? null : b)}>
+            <Chip key={b} logo={LOGOS[b]} logoAlt={`Logo de ${b}`} active={marca === b} onClick={() => setMarca(marca === b ? null : b)}>
               {b}
             </Chip>
           ))}

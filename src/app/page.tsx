@@ -21,6 +21,9 @@ export default function Home() {
           el plano técnico, con la identidad de la casa (título rojo, isotipo,
           marcas y eslogan). Intercambiada con el despiece de la R 1300, que
           ahora cierra la página. */}
+      {/* Título principal para Google y lectores de pantalla. Va oculto a la
+          vista (sr-only) para no alterar la portada, que ya muestra la marca. */}
+      <h1 className="sr-only">Quality Bikes: motos de alta cilindrada en Caracas</h1>
       <BlueprintReveal />
 
       {/* Catálogo: todas las motos en tarjetas compactas con filtros por

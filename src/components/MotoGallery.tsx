@@ -136,7 +136,7 @@ export default function MotoGallery({ moto }: { moto: Motorcycle }) {
                   : "border-black/10 opacity-60 hover:opacity-100"
               }`}
             >
-              <Foto src={src} alt="" fill placeholder sizes="(max-width: 640px) 18vw, (max-width: 1024px) 15vw, 90px" className="object-cover" />
+              <Foto src={src} alt={`${label} — miniatura ${i + 1}`} fill placeholder sizes="(max-width: 640px) 18vw, (max-width: 1024px) 15vw, 90px" className="object-cover" />
             </button>
           ))}
         </div>

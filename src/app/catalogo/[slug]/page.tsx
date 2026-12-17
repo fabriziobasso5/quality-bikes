@@ -8,7 +8,7 @@ import MotoCard from "@/components/MotoCard";
 import QuoteForm from "@/components/QuoteForm";
 import Magnetic from "@/components/Magnetic";
 import { Reveal, RevealGroup, RevealItem } from "@/components/Reveal";
-import { motorcycles, getMotoBySlug } from "@/data/motorcycles";
+import { motorcycles, getMotoBySlug, mensajeWhatsApp } from "@/data/motorcycles";
 import { buildWhatsAppLink } from "@/lib/site-config";
 import { shareMetadata } from "@/lib/og";
 
@@ -147,7 +147,7 @@ export default async function MotoDetailPage({ params }: { params: Params }) {
           <div className="mt-8 flex flex-wrap gap-4">
             <Magnetic className="inline-block">
               <a
-                href={buildWhatsAppLink(`Hola, me interesa la ${label} disponible en Quality Bikes.`)}
+                href={buildWhatsAppLink(mensajeWhatsApp(moto))}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-block rounded-full bg-brand-navy px-8 py-3 text-sm tracking-widest text-brand-bg uppercase transition hover:bg-brand-navy-soft"

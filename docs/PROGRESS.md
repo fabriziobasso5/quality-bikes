@@ -13,6 +13,9 @@ los reportes de esta carpeta.
 
 ## Historial
 
+- **16 dic 2026** — Suzuki V-Strom 250 SX y Kawasaki KLR 650 ABS pasan a
+  **próximo arribo** en todo el sitio (catálogo, menú, fichas, carrusel de la
+  portada, imagen para compartir y mensaje de WhatsApp de esas dos).
 - **14 nov 2026** — Se retira la Voge DS 900X Black Knight 2025 **usada**
   (vendida). Su dirección redirige (301) al inventario y sus fotos se guardan
   en `_archivo/vendidas/voge-ds900x-usada/`. Chequeo general de la web:

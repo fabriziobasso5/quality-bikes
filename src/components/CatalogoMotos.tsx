@@ -7,6 +7,7 @@ import MotoCover from "./MotoCover";
 import {
   estadoDe,
   estadoLabels,
+  mensajeWhatsApp,
   tipoDe,
   tipoLabels,
   type Estado,
@@ -143,7 +144,7 @@ function Tarjeta({ moto, origin }: { moto: Motorcycle; origin: BackTarget }) {
           Ver ficha →
         </Link>
         <a
-          href={buildWhatsAppLink(`Hola, me interesa la ${label} disponible en Quality Bikes.`)}
+          href={buildWhatsAppLink(mensajeWhatsApp(moto))}
           target="_blank"
           rel="noopener noreferrer"
           aria-label={`Consultar la ${label} por WhatsApp`}

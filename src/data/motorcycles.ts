@@ -113,10 +113,10 @@ export function galleryPaths(moto: Motorcycle, colorwayId?: string): string[] {
 // Inventario 2026-11: se agregan la BMW F 800 GS 2015 y la Yamaha Super Ténéré
 // 1200 2024 con fotos reales. La Voge DS 900X pasa a próximo arribo tras venderse
 // la unidad. Se retira la Yamaha WR450F Supermotard.
-// Inventario: unidades físicas en showroom (Kawasaki KLR 650 ABS, Ducati
-// Monster, Ducati Multistrada V2 S, BMW F 800 GS 2009 y 2015, Yamaha Super
+// Inventario: unidades físicas en showroom (Ducati Monster, Ducati Multistrada V2 S, BMW F 800 GS 2009 y 2015, Yamaha Super
 // Ténéré 1200, Voge DS 300X, CU 250 y CU 625). De próximo arribo: Kawasaki
-// KLE 500 SE ABS, Voge DS 900X, DS 800X Rally,
+// KLE 500 SE ABS y KLR 650 ABS, Suzuki V-Strom 250 SX (estas dos desde el
+// 16 dic 2026, pedido del cliente), Voge DS 900X, DS 800X Rally,
 // DS 625X, DS 525X y SR 450X. Se retiraron Kymco, los scooters Voge SR3/SR4,
 // la BMW G 310 GS y la Ducati Multistrada V4 S. El precio nunca se muestra
 // (decisión de negocio): "consultar disponibilidad y precio" fuerza contacto
@@ -182,14 +182,13 @@ export const motorcycles: Motorcycle[] = [
     cc: 650,
     category: "enduro",
     condition: "0km",
-    availability: "en-stock",
+    availability: "proximo-arribo",
     featured: true,
     summary: "El enduro de largo recorrido más legendario de Kawasaki, ahora con ABS de fábrica.",
     highlights: [
       "Monocilíndrico de 650 cc y 40 hp, la mecánica más probada del segmento",
       "ABS de fábrica, por primera vez de serie en el KLR",
       "870 mm de altura de asiento y 209 kg listos para cargar equipaje",
-      "Unidad 0 km disponible ahora mismo en el showroom",
     ],
     specs: { power: "40 hp", transmission: "Sincrónica", gears: "6", cylinders: "1 cilindro", color: "Negro (Ebony)", seatHeight: "870 mm", weight: "209 kg" },
     photoCount: 5,
@@ -306,7 +305,7 @@ export const motorcycles: Motorcycle[] = [
     specs: { power: "—", transmission: "Sincrónica", gears: "6", cylinders: "2 cilindros (paralelo)", color: "Gris oscuro y rojo", seatHeight: "846 / 871 mm", weight: "265 kg" },
     photoCount: 11,
   },
-    // 0 km 2027 en el showroom, en negro (fotos reales del 23 oct 2026) y en
+    // 0 km 2027, próximo arribo desde el 16 dic 2026, en negro (fotos reales del 23 oct 2026) y en
     // azul. Portadas de las dos: fotos de perfil sobre blanco de la carpeta
     // del cliente (IMG_1098.PNG negra, IMG_1101.PNG azul). Datos de la ficha
     // oficial de Suzuki Japón (modelo 2026; el cliente confirma que la 2027
@@ -322,7 +321,7 @@ export const motorcycles: Motorcycle[] = [
     cc: 249,
     category: "adventure",
     condition: "0km",
-    availability: "en-stock",
+    availability: "proximo-arribo",
     featured: true,
     summary:
       "La trail de entrada de Suzuki: monocilíndrico de 249 cc refrigerado por aceite, rueda delantera de 19\", ABS de serie y un asiento de 835 mm para viajar y moverse en ciudad con soltura. 0 km 2027, en negro y en azul.",
@@ -683,4 +682,16 @@ export function tipoDe(m: Motorcycle): Tipo {
 
 export function getMotoBySlug(slug: string) {
   return motorcycles.find((m) => m.slug === slug);
+}
+
+// Motos por llegar cuyo mensaje de WhatsApp ya dice "próximo arribo" (pedido
+// del 16 dic 2026). Extenderlo a las demás está pendiente de que lo decida el
+// dueño (docs/PROGRESS.md).
+const AVISA_ARRIBO_EN_WHATSAPP = new Set(["kawasaki-klr-650-abs", "suzuki-v-strom-250-sx"]);
+
+/** Mensaje que abre el chat de WhatsApp desde la tarjeta o la ficha. */
+export function mensajeWhatsApp(m: Motorcycle) {
+  const porLlegar =
+    m.availability === "proximo-arribo" && AVISA_ARRIBO_EN_WHATSAPP.has(m.slug);
+  return `Hola, me interesa la ${m.brand} ${m.model} ${porLlegar ? "(próximo arribo)" : "disponible"} en Quality Bikes.`;
 }

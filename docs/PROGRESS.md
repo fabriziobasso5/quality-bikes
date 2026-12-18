@@ -34,7 +34,7 @@ los reportes de esta carpeta.
 Sugerencias del chequeo del 14 nov (detalle en `docs/CHEQUEO-NOV-2026.md`).
 **No se aplica ninguna hasta que el dueño elija.**
 
-- 🔴 www.qualitybikesvzla.com da error de seguridad (certificado vencido). El DNS en Wix ya apunta a Vercel: se arregla en Vercel.
+- 🔴 www.qualitybikesvzla.com da error de seguridad (certificado vencido). Causa: "www" está agregado al proyecto en Vercel pero sin verificar. Falta en Wix (DNS del dominio) un registro TXT: nombre `_vercel`, valor `vc-domain-verify=www.qualitybikesvzla.com,c21fd0e6ce619e8253ee`, SIN borrar el TXT `_vercel` que ya existe. Después, verificar en Vercel y dejar "www" redirigiendo a la dirección sin www.
 - 🔴 Crear sitemap.xml y robots.txt.
 - 🟡 Mensaje de WhatsApp de las motos usadas (no dice "usada").
 - 🟡 Página de error 404 en español.

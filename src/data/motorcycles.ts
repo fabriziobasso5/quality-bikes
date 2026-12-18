@@ -689,14 +689,11 @@ export function getMotoBySlug(slug: string) {
   return motorcycles.find((m) => m.slug === slug);
 }
 
-// Motos por llegar cuyo mensaje de WhatsApp ya dice "próximo arribo" (pedido
-// del 16 dic 2026). Extenderlo a las demás está pendiente de que lo decida el
-// dueño (docs/PROGRESS.md).
-const AVISA_ARRIBO_EN_WHATSAPP = new Set(["kawasaki-klr-650-abs", "suzuki-v-strom-250-sx"]);
-
-/** Mensaje que abre el chat de WhatsApp desde la tarjeta o la ficha. */
+/**
+ * Mensaje que abre el chat de WhatsApp desde la tarjeta o la ficha. Una moto
+ * por llegar no se anuncia como "disponible".
+ */
 export function mensajeWhatsApp(m: Motorcycle) {
-  const porLlegar =
-    m.availability === "proximo-arribo" && AVISA_ARRIBO_EN_WHATSAPP.has(m.slug);
-  return `Hola, me interesa la ${m.brand} ${m.model} ${porLlegar ? "(próximo arribo)" : "disponible"} en Quality Bikes.`;
+  const estado = m.availability === "proximo-arribo" ? "(próximo arribo)" : "disponible";
+  return `Hola, me interesa la ${m.brand} ${m.model} ${estado} en Quality Bikes.`;
 }

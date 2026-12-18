@@ -13,6 +13,8 @@ los reportes de esta carpeta.
 
 ## Historial
 
+- **18 dic 2026** — El mensaje de WhatsApp de todas las motos por llegar dice
+  "(próximo arribo)" en vez de "disponible". Daniel confirmó que ninguna ha llegado.
 - **18 dic 2026** — Las motos de **próximo arribo** muestran solo la portada
   (una por color) en su ficha. Las demás fotos no se borraron: vuelven solas
   cuando la moto pase a disponible.
@@ -32,11 +34,9 @@ los reportes de esta carpeta.
 Sugerencias del chequeo del 14 nov (detalle en `docs/CHEQUEO-NOV-2026.md`).
 **No se aplica ninguna hasta que el dueño elija.**
 
-- 🔴 www.qualitybikesvzla.com da error de seguridad (certificado vencido).
-- 🔴 DS 625X marcada "aún no llega", pero con 9 fotos reales del showroom: confirmar su estado.
+- 🔴 www.qualitybikesvzla.com da error de seguridad (certificado vencido). El DNS en Wix ya apunta a Vercel: se arregla en Vercel.
 - 🔴 Crear sitemap.xml y robots.txt.
-- 🟡 Mensaje de WhatsApp de las motos de próximo arribo y de las usadas.
-- 🟡 Confirmar si llegaron KLE 500, DS 800X Rally, DS 525X y SR 450X.
+- 🟡 Mensaje de WhatsApp de las motos usadas (no dice "usada").
 - 🟡 Página de error 404 en español.
 - 🟡 Marcas (Honda/Triumph, "8 marcas") y dirección del showroom por confirmar.
 - 🟡 Datos estructurados para Google, H1 de la portada y contraste de textos pequeños.

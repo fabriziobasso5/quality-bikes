@@ -84,8 +84,13 @@ export function defaultColorway(moto: Motorcycle) {
  * subcarpeta por color; sin ellos, directamente de la carpeta del modelo. Todo
  * el sitio pasa por aquí para que las tarjetas y la galería nunca apunten a
  * rutas distintas.
+ *
+ * Las motos de próximo arribo muestran solo la portada de cada color (pedido
+ * del 18 dic 2026): sus demás fotos siguen en el repo y vuelven solas cuando
+ * la moto pase a "en-stock".
  */
 export function motoPhotoPaths(moto: Motorcycle, colorwayId?: string): string[] {
+  if (moto.availability === "proximo-arribo") return [];
   const cw = moto.colorways?.find((c) => c.id === colorwayId) ?? defaultColorway(moto);
   if (cw) {
     return Array.from(

@@ -13,6 +13,9 @@ los reportes de esta carpeta.
 
 ## Historial
 
+- **18 dic 2026** — Las motos de **próximo arribo** muestran solo la portada
+  (una por color) en su ficha. Las demás fotos no se borraron: vuelven solas
+  cuando la moto pase a disponible.
 - **16 dic 2026** — Suzuki V-Strom 250 SX y Kawasaki KLR 650 ABS pasan a
   **próximo arribo** en todo el sitio (catálogo, menú, fichas, carrusel de la
   portada, imagen para compartir y mensaje de WhatsApp de esas dos).

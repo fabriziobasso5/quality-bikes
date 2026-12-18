@@ -66,9 +66,11 @@ export default function MotoGallery({ moto }: { moto: Motorcycle }) {
             Edición especial
           </span>
         )}
-        <span className="pointer-events-none absolute right-3 bottom-3 rounded-full bg-black/45 px-2.5 py-1 font-mono text-[10px] tracking-[0.14em] text-white/90 uppercase backdrop-blur-sm">
-          {active + 1}/{srcs.length}
-        </span>
+        {srcs.length > 1 && (
+          <span className="pointer-events-none absolute right-3 bottom-3 rounded-full bg-black/45 px-2.5 py-1 font-mono text-[10px] tracking-[0.14em] text-white/90 uppercase backdrop-blur-sm">
+            {active + 1}/{srcs.length}
+          </span>
+        )}
       </button>
 
       {colorways && colorways.length > 1 && (
@@ -112,7 +114,7 @@ export default function MotoGallery({ moto }: { moto: Motorcycle }) {
         </div>
       )}
 
-      {colorway?.accessories && colorway.accessories.length > 0 && (
+      {srcs.length > 1 && colorway?.accessories && colorway.accessories.length > 0 && (
         <p className="mt-3 font-mono text-[11px] leading-relaxed text-brand-text/50">
           Unidad fotografiada con {colorway.accessories.join(" · ")} — accesorios
           opcionales, consúltanos para montarlos.

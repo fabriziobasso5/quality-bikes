@@ -13,6 +13,10 @@ los reportes de esta carpeta.
 
 ## Historial
 
+- **18 dic 2026** — Arreglado `www.qualitybikesvzla.com`: faltaba en Wix el
+  registro TXT `_vercel` que verifica el "www" en Vercel (proyecto
+  quality-bikes, equipo QUALITY). Ahora lleva a la dirección sin www. No borrar
+  los dos registros TXT `_vercel`.
 - **18 dic 2026** — El mensaje de WhatsApp de todas las motos por llegar dice
   "(próximo arribo)" en vez de "disponible". Daniel confirmó que ninguna ha llegado.
 - **18 dic 2026** — Las motos de **próximo arribo** muestran solo la portada
@@ -34,7 +38,6 @@ los reportes de esta carpeta.
 Sugerencias del chequeo del 14 nov (detalle en `docs/CHEQUEO-NOV-2026.md`).
 **No se aplica ninguna hasta que el dueño elija.**
 
-- 🔴 www.qualitybikesvzla.com da error de seguridad (certificado vencido). Causa: "www" está agregado al proyecto en Vercel pero sin verificar. Falta en Wix (DNS del dominio) un registro TXT: nombre `_vercel`, valor `vc-domain-verify=www.qualitybikesvzla.com,c21fd0e6ce619e8253ee`, SIN borrar el TXT `_vercel` que ya existe. Después, verificar en Vercel y dejar "www" redirigiendo a la dirección sin www.
 - 🔴 Crear sitemap.xml y robots.txt.
 - 🟡 Mensaje de WhatsApp de las motos usadas (no dice "usada").
 - 🟡 Página de error 404 en español.

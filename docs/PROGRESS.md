@@ -18,8 +18,7 @@ los reportes de esta carpeta.
   en `src/lib/recomendar.ts`) con botón en la portada y el menú, página de error en
   español, datos estructurados para Google, y mensaje de WhatsApp que dice si la
   moto es nueva o usada, con el año y el enlace a la ficha. Medición con Vercel Web
-  Analytics (`src/lib/medicion.ts`). **Falta que el dueño toque "Enable" en la
-  pestaña Analytics del proyecto en Vercel; hasta entonces no cuenta nada.**
+  Analytics (`src/lib/medicion.ts`). Activada el 19 dic 2026 y comprobada en vivo.
 - **18 dic 2026** — Arreglado `www.qualitybikesvzla.com`: faltaba en Wix el
   registro TXT `_vercel` que verifica el "www" en Vercel (proyecto
   quality-bikes, equipo QUALITY). Ahora lleva a la dirección sin www. No borrar

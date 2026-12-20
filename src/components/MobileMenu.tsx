@@ -13,6 +13,7 @@ import {
 } from "@/lib/catalog-panel";
 
 const navItems = [
+  { href: "/encuentra-tu-moto", label: "Encuentra tu moto" },
   { href: "/productos", label: "Productos" },
   { href: "/nosotros", label: "Nosotros" },
   { href: "/contacto", label: "Contacto" },

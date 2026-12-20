@@ -1,3 +1,5 @@
+import { siteConfig } from "@/lib/site-config";
+
 export type MotoCategory =
   | "dual-sport"
   | "enduro"
@@ -694,6 +696,7 @@ export function getMotoBySlug(slug: string) {
  * por llegar no se anuncia como "disponible".
  */
 export function mensajeWhatsApp(m: Motorcycle) {
-  const estado = m.availability === "proximo-arribo" ? "(próximo arribo)" : "disponible";
-  return `Hola, me interesa la ${m.brand} ${m.model} ${estado} en Quality Bikes.`;
+  const estado = { nueva: "nueva disponible", usada: "usada disponible", "proximo-arribo": "(próximo arribo)" }[estadoDe(m)];
+  // El enlace va al final: quien atiende abre la ficha exacta (hay modelos repetidos con otro año o estado).
+  return `Hola, me interesa la ${m.brand} ${m.model}${m.year ? ` ${m.year}` : ""} ${estado} en Quality Bikes.\n${siteConfig.url}/catalogo/${m.slug}`;
 }

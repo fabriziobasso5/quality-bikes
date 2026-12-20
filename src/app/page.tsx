@@ -3,6 +3,7 @@ import Link from "next/link";
 import BrandStats from "@/components/BrandStats";
 import BlueprintReveal from "@/components/BlueprintReveal";
 import CatalogoMotos from "@/components/CatalogoMotos";
+import { DatosTienda } from "@/components/DatosEstructurados";
 import FeaturedArrivals from "@/components/FeaturedArrivals";
 import { Reveal, RevealGroup, RevealItem } from "@/components/Reveal";
 import { motorcycles } from "@/data/motorcycles";
@@ -24,7 +25,24 @@ export default function Home() {
       {/* Título principal para Google y lectores de pantalla. Va oculto a la
           vista (sr-only) para no alterar la portada, que ya muestra la marca. */}
       <h1 className="sr-only">Quality Bikes: motos de alta cilindrada en Caracas</h1>
+      <DatosTienda />
       <BlueprintReveal />
+
+      {/* Buscador de tres preguntas: la puerta para quien no sabe qué moto quiere. */}
+      <section className="border-b border-black/10 bg-brand-bg-soft">
+        <div className="mx-auto flex max-w-7xl flex-col gap-6 px-6 py-10 sm:flex-row sm:items-center sm:justify-between sm:py-12">
+          <div>
+            <h2 className="font-display text-2xl tracking-wide uppercase sm:text-3xl">¿No sabes cuál elegir?</h2>
+            <p className="mt-2 text-brand-text/70">Responde tres preguntas y te mostramos las que más se acercan a ti.</p>
+          </div>
+          <Link
+            href="/encuentra-tu-moto"
+            className="inline-flex min-h-12 shrink-0 items-center justify-center rounded-full bg-brand-red px-8 text-xs font-medium tracking-widest text-white uppercase transition hover:brightness-90"
+          >
+            Encuentra tu moto →
+          </Link>
+        </div>
+      </section>
 
       {/* Catálogo: todas las motos en tarjetas compactas con filtros por
           marca, tipo y estado, buscador y contador. Antes era una columna con
@@ -35,7 +53,7 @@ export default function Home() {
         <Reveal>
           <p className="text-xs tracking-[0.3em] text-brand-red uppercase">Catálogo</p>
           <h2 className="mt-3 max-w-xl font-display text-4xl leading-tight tracking-wide uppercase sm:text-5xl">
-            Encuentra tu moto
+            Todas las motos
           </h2>
           <p className="mt-4 max-w-lg text-brand-text/65">
             Nuevas, usadas y por llegar. Filtra por marca, tipo o estado y escríbenos por

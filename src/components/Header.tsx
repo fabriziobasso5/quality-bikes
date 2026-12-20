@@ -22,6 +22,7 @@ import {
 const PANEL_SCROLL_KEY = "qb:catalog-scroll";
 
 const navItems = [
+  { href: "/encuentra-tu-moto", label: "Encuentra tu moto" },
   { href: "/productos", label: "Productos" },
   { href: "/nosotros", label: "Nosotros" },
   { href: "/contacto", label: "Contacto" },
@@ -180,7 +181,7 @@ export default function Header() {
             )}
           </div>
 
-          <nav className="hidden items-center gap-8 font-display text-base tracking-wide uppercase md:flex">
+          <nav className="hidden items-center gap-5 font-display text-[13px] tracking-wide whitespace-nowrap uppercase md:flex lg:gap-8 lg:text-base">
             <button
               onClick={toggle}
               aria-expanded={catalogOpen}

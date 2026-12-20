@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { DatosMoto } from "@/components/DatosEstructurados";
 import BackLink from "@/components/BackLink";
 import Eyebrow from "@/components/Eyebrow";
 import MotoGallery from "@/components/MotoGallery";
@@ -54,6 +55,7 @@ export default async function MotoDetailPage({ params }: { params: Params }) {
 
   return (
     <div className="mx-auto max-w-7xl px-6 py-16">
+      <DatosMoto moto={moto} />
       <BackLink className="mb-6" />
       <nav className="mb-8 flex items-center gap-2 font-mono text-xs tracking-[0.08em] text-brand-text/60 uppercase">
         <span aria-hidden className="text-brand-red">

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { anotarWhatsApp } from "@/lib/medicion";
 import { buildWhatsAppLink } from "@/lib/site-config";
 
 // Por ahora el formulario arma el mensaje y abre WhatsApp (no requiere backend).
@@ -20,6 +21,7 @@ export default function QuoteForm({ motoLabel }: { motoLabel: string }) {
       .filter(Boolean)
       .join(" ");
 
+    anotarWhatsApp();
     window.open(buildWhatsAppLink(message), "_blank", "noopener,noreferrer");
   }
 

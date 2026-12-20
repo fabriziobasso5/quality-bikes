@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { anotarWhatsApp } from "@/lib/medicion";
 import { buildWhatsAppLink } from "@/lib/site-config";
 
 // TODO: cuando exista backend/CRM, reemplazar el submit por un POST real
@@ -22,6 +23,7 @@ export default function ContactForm() {
       .filter(Boolean)
       .join(" ");
 
+    anotarWhatsApp();
     window.open(buildWhatsAppLink(text), "_blank", "noopener,noreferrer");
   }
 

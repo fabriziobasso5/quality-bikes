@@ -15,6 +15,7 @@ import { CartProvider } from "@/components/cart/CartContext";
 import CartFloat from "@/components/cart/CartFloat";
 import MotionProvider from "@/components/MotionProvider";
 import IntroLoader from "@/components/IntroLoader";
+import Medicion from "@/components/Medicion";
 import CustomCursor from "@/components/CustomCursor";
 import { siteConfig } from "@/lib/site-config";
 import { withBasePath } from "@/lib/base-path";
@@ -119,6 +120,7 @@ export default function RootLayout({
             <WhatsAppFloat />
             <CartFloat />
             <CustomCursor />
+            <Medicion />
           </CartProvider>
         </MotionProvider>
       </body>

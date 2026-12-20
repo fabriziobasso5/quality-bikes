@@ -3,7 +3,7 @@
 Registro corto de lo hecho y lo pendiente. El detalle de cada revisión está en
 los reportes de esta carpeta.
 
-## Estado actual (14 nov 2026)
+## Estado actual (19 dic 2026)
 
 - Producción: https://qualitybikesvzla.com (Vercel; cada push a `main` publica).
 - Catálogo: 15 motos — 6 nuevas, 4 usadas, 5 de próximo arribo. Marcas:
@@ -13,6 +13,13 @@ los reportes de esta carpeta.
 
 ## Historial
 
+- **19 dic 2026** — Pedido por Daniel ("aplica todas las sugerencias"): página
+  `/encuentra-tu-moto` (tres preguntas → tres motos del catálogo; las reglas están
+  en `src/lib/recomendar.ts`) con botón en la portada y el menú, página de error en
+  español, datos estructurados para Google, y mensaje de WhatsApp que dice si la
+  moto es nueva o usada, con el año y el enlace a la ficha. Medición con Vercel Web
+  Analytics (`src/lib/medicion.ts`). **Falta que el dueño toque "Enable" en la
+  pestaña Analytics del proyecto en Vercel; hasta entonces no cuenta nada.**
 - **18 dic 2026** — Arreglado `www.qualitybikesvzla.com`: faltaba en Wix el
   registro TXT `_vercel` que verifica el "www" en Vercel (proyecto
   quality-bikes, equipo QUALITY). Ahora lleva a la dirección sin www. No borrar
@@ -38,11 +45,8 @@ los reportes de esta carpeta.
 Sugerencias del chequeo del 14 nov (detalle en `docs/CHEQUEO-NOV-2026.md`).
 **No se aplica ninguna hasta que el dueño elija.**
 
-- 🔴 Crear sitemap.xml y robots.txt.
-- 🟡 Mensaje de WhatsApp de las motos usadas (no dice "usada").
-- 🟡 Página de error 404 en español.
 - 🟡 Marcas (Honda/Triumph, "8 marcas") y dirección del showroom por confirmar.
-- 🟡 Datos estructurados para Google, H1 de la portada y contraste de textos pequeños.
+- 🟡 H1 de la portada y contraste de textos pequeños.
 - 🟡 Repositorio de GitHub público: decidir si pasa a privado.
 - 🟡 Fotos de poca resolución (portada V-Strom negra, wheelie de Nosotros, Monster usada).
 - 🟢 Ideas menores (textos de productos, "Sincrónica", "SCROLL", etc.).

@@ -6,6 +6,7 @@ import { FondoCarbono } from "@/components/Foto";
 
 // Enlaces del footer distintos de "Catálogo" (ese abre el mega-menú, no navega).
 const navLinks = [
+  { href: "/encuentra-tu-moto", label: "Encuentra tu moto" },
   { href: "/productos", label: "Productos" },
   { href: "/nosotros", label: "Nosotros" },
   { href: "/contacto", label: "Contacto" },

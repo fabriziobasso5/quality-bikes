@@ -130,12 +130,13 @@ export function galleryPaths(moto: Motorcycle, colorwayId?: string): string[] {
 // directo.
 export const motorcycles: Motorcycle[] = [
   {
-    // Datos de la ficha oficial Kawasaki 2026 (2026KLE500-SE-ABS.pdf): las
-    // medidas del folleto vienen en pulgadas y libras, aquí van convertidas.
+    // Datos de la ficha oficial Kawasaki 2027 (kawasaki-la.com, 2027-kle500-se-abs):
+    // las medidas vienen en pulgadas y libras, aquí van convertidas. La toma
+    // USB-C es accesorio, no viene de serie.
     slug: "kawasaki-kle-500",
     brand: "Kawasaki",
     model: "KLE 500 SE ABS",
-    year: 2026,
+    year: 2027,
     cc: 451,
     category: "dual-sport",
     condition: "0km",
@@ -147,7 +148,7 @@ export const motorcycles: Motorcycle[] = [
       "Bicilíndrico paralelo de 451 cc con 51 hp a 10.000 rpm y 43 Nm a 7.500 rpm",
       "Rueda delantera de 21\" y horquilla invertida de 43 mm con 211 mm de recorrido",
       "185 mm de despeje al suelo sobre chasis trellis de acero de alta resistencia",
-      "Acabado SE de serie: pantalla regulable en altura, cubremanos, cubrecárter de aluminio y toma USB-C",
+      "Acabado SE de serie: pantalla regulable en altura, cubremanos y cubrecárter de aluminio",
       "Cuadro TFT a color de 4,3\" con conectividad al móvil e iluminación full LED",
       "ABS de serie en los dos discos — 300 mm delante, 230 mm detrás",
     ],
@@ -185,7 +186,7 @@ export const motorcycles: Motorcycle[] = [
     slug: "kawasaki-klr-650-abs",
     brand: "Kawasaki",
     model: "KLR 650 ABS",
-    year: 2026,
+    year: 2027,
     cc: 650,
     category: "enduro",
     condition: "0km",
@@ -194,10 +195,10 @@ export const motorcycles: Motorcycle[] = [
     summary: "El enduro de largo recorrido más legendario de Kawasaki, ahora con ABS de fábrica.",
     highlights: [
       "Monocilíndrico de 650 cc y 40 hp, la mecánica más probada del segmento",
-      "ABS de fábrica, por primera vez de serie en el KLR",
+      "ABS de fábrica en los dos discos — 300 mm delante, 240 mm detrás",
       "870 mm de altura de asiento y 209 kg listos para cargar equipaje",
     ],
-    specs: { power: "40 hp", transmission: "Sincrónica", gears: "6", cylinders: "1 cilindro", color: "Negro (Ebony)", seatHeight: "870 mm", weight: "209 kg" },
+    specs: { power: "40 hp", transmission: "Sincrónica", gears: "5", cylinders: "1 cilindro", color: "Negro (Metallic Spark Black)", seatHeight: "870 mm", weight: "209 kg" },
     photoCount: 5,
   },
   {
@@ -362,7 +363,7 @@ export const motorcycles: Motorcycle[] = [
     slug: "voge-ds-900x",
     brand: "Voge",
     model: "DS 900X",
-    year: 2026,
+    year: 2027,
     cc: 895,
     category: "dual-sport",
     condition: "0km",
@@ -374,7 +375,7 @@ export const motorcycles: Motorcycle[] = [
       "Tornillería y despieces compatibles con BMW, a una fracción del precio",
       "825 mm de altura de asiento, la más accesible de la gama grande",
     ],
-    specs: { power: "94 hp", transmission: "Sincrónica", gears: "6", cylinders: "2 cilindros", color: "Gris Verde", seatHeight: "825 mm", weight: "215 kg" },
+    specs: { power: "94 hp", transmission: "Sincrónica", gears: "6", cylinders: "2 cilindros", color: "Gris Verde", seatHeight: "825 mm", weight: "238 kg" },
     // Solo queda disponible la Gris Verde (nov. 2026): su foto de prensa sobre
     // blanco es la portada y la única de la ficha. Las Black Knight y Gris
     // Azul 0 km se retiraron de la página.
@@ -384,7 +385,7 @@ export const motorcycles: Motorcycle[] = [
     slug: "voge-ds-800x-rally",
     brand: "Voge",
     model: "DS 800X Rally",
-    year: 2026,
+    year: 2027,
     cc: 798,
     category: "dual-sport",
     condition: "0km",
@@ -394,7 +395,7 @@ export const motorcycles: Motorcycle[] = [
     highlights: [
       "Bicilíndrico de 798 cc y 94 hp con ABS y control de tracción conmutables",
       "850 mm de asiento y cotas de rally: la más off-road de la gama DS",
-      "213 kg, doce menos que la DS 900X pese a la misma potencia",
+      "213 kg, 25 menos que la DS 900X con la misma potencia",
     ],
     specs: { power: "94 hp", transmission: "Sincrónica", gears: "6", cylinders: "2 cilindros", color: "Blanco Azul · Black Knight", seatHeight: "850 mm", weight: "213 kg" },
     photoCount: 0,
@@ -420,7 +421,7 @@ export const motorcycles: Motorcycle[] = [
     slug: "voge-ds-625x",
     brand: "Voge",
     model: "DS 625X",
-    year: 2026,
+    year: 2027,
     cc: 581,
     category: "dual-sport",
     condition: "0km",
@@ -430,9 +431,9 @@ export const motorcycles: Motorcycle[] = [
     highlights: [
       "Cigüeñal a 270°: el tacto y el sonido de una gran trail en 581 cc",
       "Dos modos de manejo, Eco y Sport, con ABS y control de tracción conmutables",
-      "191 kg, la más ligera de las bicilíndricas de la gama",
+      "63 hp a 9.000 rpm y 57 Nm a 6.500 rpm, con doble disco delantero y pinzas Nissin",
     ],
-    specs: { power: "63 hp", transmission: "Sincrónica", gears: "6", cylinders: "2 cilindros", color: "Beige · Black Knight", seatHeight: "835 mm", weight: "191 kg" },
+    specs: { power: "63 hp", transmission: "Sincrónica", gears: "6", cylinders: "2 cilindros", color: "Beige · Black Knight", seatHeight: "835 mm", weight: "206 kg" },
     // Galería con las 9 fotos reales de la unidad Beige en el showroom (sesión
     // de septiembre 2026; no hay toma de perfil, abre en tres cuartos).
     photoCount: 9,

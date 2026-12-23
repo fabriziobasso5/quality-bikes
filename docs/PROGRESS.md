@@ -13,6 +13,13 @@ los reportes de esta carpeta.
 
 ## Historial
 
+- **22 dic 2026** — Pasan de 2026 a **2027** (confirmado por Daniel): Voge DS 900X,
+  DS 800X Rally y DS 625X, Kawasaki KLE 500 SE ABS y KLR 650 ABS. La DS 525X sigue
+  en 2026. Datos ajustados con la ficha del fabricante: peso de la DS 900X (238 kg)
+  y la DS 625X (206 kg), KLR con 5 marchas y color Metallic Spark Black, y la toma
+  USB-C de la KLE es accesorio. La suspensión electrónica de las DS 900X y 625X 2027
+  solo la anuncia el importador del Reino Unido: no se publica hasta confirmarla.
+  Imágenes para compartir de las cinco, actualizadas.
 - **19 dic 2026** — Pedido por Daniel ("aplica todas las sugerencias"): página
   `/encuentra-tu-moto` (tres preguntas → tres motos del catálogo; las reglas están
   en `src/lib/recomendar.ts`) con botón en la portada y el menú, página de error en

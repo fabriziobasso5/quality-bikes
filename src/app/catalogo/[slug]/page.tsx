@@ -28,10 +28,15 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const moto = getMotoBySlug(slug);
   if (!moto) return {};
 
-  const title = `${moto.brand} ${moto.model} — Consultar disponibilidad`;
+  // Con el año y la ciudad: así dos unidades del mismo modelo no comparten
+  // título en Google (había dos "BMW F 800 GS" iguales) y cabe entero.
+  const title = `${moto.brand} ${moto.model}${moto.year ? ` ${moto.year}` : ""} en Caracas`;
+  // Google corta la descripción hacia los 160 caracteres: se corta antes, en palabra entera.
+  const corta =
+    moto.summary.length <= 158 ? moto.summary : `${moto.summary.slice(0, 157).replace(/\s+\S*$/, "").replace(/[,;:]$/, "")}…`;
   return {
     title,
-    description: moto.summary,
+    description: corta,
     ...shareMetadata({
       title: `${moto.brand} ${moto.model}${moto.year ? ` ${moto.year}` : ""} | Quality Bikes`,
       description: moto.summary,

@@ -56,7 +56,7 @@ export default function BrandStats() {
 
   return (
     <section className="border-y border-black/5 py-16 sm:py-20">
-      <dl className="mx-auto flex max-w-5xl flex-wrap items-start justify-center gap-x-20 gap-y-10 px-6 text-center">
+      <dl className="mx-auto grid max-w-5xl grid-cols-2 items-start gap-x-6 gap-y-10 px-6 text-center sm:flex sm:flex-wrap sm:justify-center sm:gap-x-20">
         {stats.map((stat) => (
           <div key={stat.label}>
             <dd className="font-display text-5xl tracking-wide text-brand-navy sm:text-6xl">

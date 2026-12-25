@@ -95,7 +95,8 @@ export const metadata: Metadata = {
   icons: {
     icon: withBasePath("/assets/logo/quality-bikes-isotipo-qb.svg"),
     shortcut: withBasePath("/assets/logo/quality-bikes-isotipo-qb.svg"),
-    apple: withBasePath("/assets/logo/quality-bikes-isotipo-qb.svg"),
+    // iPhone no acepta SVG como icono de pantalla de inicio: va en PNG (25 dic 2026).
+    apple: { url: withBasePath("/assets/logo/icono-180.png"), sizes: "180x180", type: "image/png" },
   },
 };
 

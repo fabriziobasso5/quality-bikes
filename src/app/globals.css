@@ -277,3 +277,35 @@ body::after {
 .qb-lit .qb-cta {
   pointer-events: auto;
 }
+
+/*
+  La ficha en una hoja (25 dic 2026). Al imprimir la página de una moto (o "Guardar ficha en PDF")
+  solo sale `#hoja-pdf` (HojaPDF.tsx): se oculta todo lo que no sea la hoja, lo que lleva dentro o
+  lo que la contiene. Las demás páginas se imprimen como siempre.
+*/
+@media print {
+  @page {
+    size: A4;
+    margin: 11mm 12mm;
+  }
+  html:has(#hoja-pdf),
+  html:has(#hoja-pdf) body {
+    background: #fff !important;
+    height: auto !important;
+    min-height: 0 !important;
+  }
+  body:has(#hoja-pdf) *:not(#hoja-pdf, #hoja-pdf *, :has(#hoja-pdf)) {
+    display: none !important;
+  }
+  #hoja-pdf {
+    display: flex !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  body:has(#hoja-pdf) :has(#hoja-pdf) {
+    opacity: 1 !important;
+    transform: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+}

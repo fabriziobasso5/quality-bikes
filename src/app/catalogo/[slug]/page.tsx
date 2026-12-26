@@ -8,6 +8,8 @@ import OpenCatalogButton from "@/components/OpenCatalogButton";
 import MotoCard from "@/components/MotoCard";
 import QuoteForm from "@/components/QuoteForm";
 import Magnetic from "@/components/Magnetic";
+import HojaPDF from "@/components/HojaPDF";
+import BotonFichaPDF from "@/components/BotonFichaPDF";
 import { Reveal, RevealGroup, RevealItem } from "@/components/Reveal";
 import { motorcycles, getMotoBySlug, mensajeWhatsApp } from "@/data/motorcycles";
 import { buildWhatsAppLink } from "@/lib/site-config";
@@ -57,6 +59,17 @@ export default async function MotoDetailPage({ params }: { params: Params }) {
   const related = motorcycles
     .filter((m) => m.category === moto.category && m.slug !== moto.slug)
     .slice(0, 3);
+
+  // Las filas de la hoja técnica: las usan la ficha y la hoja en PDF.
+  const filas: (readonly [string, string])[] = [
+    ["Año", moto.year ? String(moto.year) : "—"],
+    ["Cilindros", moto.specs.cylinders],
+    ["Transmisión", moto.specs.transmission],
+    ["Marchas", moto.specs.gears],
+    ["Color", moto.specs.color],
+    ...(moto.specs.seatHeight ? ([["Altura de asiento", moto.specs.seatHeight]] as const) : []),
+    ["Estado", moto.condition === "0km" ? "0 km" : `Seminueva${moto.mileageKm ? ` · ${moto.mileageKm} km` : ""}`],
+  ];
 
   return (
     <div className="mx-auto max-w-7xl px-6 py-16">
@@ -120,24 +133,7 @@ export default async function MotoDetailPage({ params }: { params: Params }) {
           </div>
 
           <dl className="divide-y divide-black/[0.07] border-b border-black/10">
-            {(
-              [
-                ["Año", moto.year ? String(moto.year) : "—"],
-                ["Cilindros", moto.specs.cylinders],
-                ["Transmisión", moto.specs.transmission],
-                ["Marchas", moto.specs.gears],
-                ["Color", moto.specs.color],
-                ...(moto.specs.seatHeight
-                  ? ([["Altura de asiento", moto.specs.seatHeight]] as const)
-                  : []),
-                [
-                  "Estado",
-                  moto.condition === "0km"
-                    ? "0 km"
-                    : `Seminueva${moto.mileageKm ? ` · ${moto.mileageKm} km` : ""}`,
-                ],
-              ] as const
-            ).map(([label, value]) => (
+            {filas.map(([label, value]) => (
               <div key={label} className="flex items-baseline justify-between gap-6 py-3.5">
                 <dt className="font-mono text-[11px] tracking-[0.15em] text-brand-text/65 uppercase">
                   {label}
@@ -162,6 +158,7 @@ export default async function MotoDetailPage({ params }: { params: Params }) {
                 Consultar por WhatsApp
               </a>
             </Magnetic>
+            <BotonFichaPDF className="rounded-full border border-black/15 px-6 py-3 text-sm tracking-widest text-brand-text/80 uppercase transition hover:border-brand-navy hover:text-brand-navy" />
           </div>
         </div>
       </div>
@@ -212,6 +209,7 @@ export default async function MotoDetailPage({ params }: { params: Params }) {
           </RevealGroup>
         </div>
       )}
+      <HojaPDF moto={moto} filas={filas} />
     </div>
   );
 }

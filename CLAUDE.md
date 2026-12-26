@@ -61,3 +61,10 @@ La regla completa vive en AGENTS.md y se carga con la línea de abajo; ese archi
 una herramienta automática, así que su texto no se copia aquí para que no quede desactualizado.
 
 @AGENTS.md
+
+## La ficha en PDF (25 dic 2026)
+Cada moto lleva "Guardar ficha en PDF" (`BotonFichaPDF.tsx`): abre la impresión del navegador y lo
+único que sale es `HojaPDF.tsx`, una hoja A4 justa (logo, foto sobre blanco, datos, bondades, tres
+fotos reales y un QR a la ficha). Sin precio. La regla `@media print` de `globals.css` esconde lo
+demás solo donde existe `#hoja-pdf`. Para probarla: Playwright `page.pdf({ preferCSSPageSize: true })`
+y comprobar que sale UNA página.

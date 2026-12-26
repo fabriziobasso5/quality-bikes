@@ -97,14 +97,14 @@ export default function CartFloat() {
                   type="button"
                   onClick={() => setOpen(false)}
                   aria-label="Cerrar"
-                  className="text-brand-text/50 transition hover:text-brand-red"
+                  className="text-brand-text/65 transition hover:text-brand-red"
                 >
                   ✕
                 </button>
               </div>
 
               {!hasItems ? (
-                <p className="px-5 py-10 text-center text-sm text-brand-text/50">
+                <p className="px-5 py-10 text-center text-sm text-brand-text/65">
                   Tu pedido está vacío. Añade productos desde su ficha.
                 </p>
               ) : (
@@ -116,7 +116,7 @@ export default function CartFloat() {
                         <li key={key} className="flex items-start gap-3 px-5 py-4">
                           <div className="min-w-0 flex-1">
                             <p className="truncate text-sm font-medium">{it.name}</p>
-                            <p className="mt-0.5 text-[11px] tracking-wide text-brand-text/50 uppercase">
+                            <p className="mt-0.5 text-[11px] tracking-wide text-brand-text/65 uppercase">
                               {getProductBrand(it.brand)?.name}
                               {it.presentation ? ` · ${it.presentation}` : ""}
                             </p>
@@ -144,7 +144,7 @@ export default function CartFloat() {
                             type="button"
                             onClick={() => remove(key)}
                             aria-label={`Quitar ${it.name}`}
-                            className="text-xs text-brand-text/40 transition hover:text-brand-red"
+                            className="text-xs text-brand-text/60 transition hover:text-brand-red"
                           >
                             Quitar
                           </button>
@@ -165,11 +165,11 @@ export default function CartFloat() {
                     <button
                       type="button"
                       onClick={clear}
-                      className="mt-3 w-full text-center text-xs tracking-wide text-brand-text/40 uppercase transition hover:text-brand-red"
+                      className="mt-3 w-full text-center text-xs tracking-wide text-brand-text/60 uppercase transition hover:text-brand-red"
                     >
                       Vaciar pedido
                     </button>
-                    <p className="mt-3 text-center text-[11px] text-brand-text/40">
+                    <p className="mt-3 text-center text-[11px] text-brand-text/60">
                       Sin precios — te cotizamos por WhatsApp.
                     </p>
                   </div>

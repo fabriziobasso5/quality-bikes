@@ -267,7 +267,7 @@ export default function Header() {
                             </span>
                           )}
                         </div>
-                        <p className="mt-3 text-[11px] tracking-widest text-brand-text/50 uppercase">
+                        <p className="mt-3 text-[11px] tracking-widest text-brand-text/65 uppercase">
                           {moto.brand}
                         </p>
                         <p className="font-display text-sm tracking-wide uppercase text-brand-text group-hover:text-brand-red">

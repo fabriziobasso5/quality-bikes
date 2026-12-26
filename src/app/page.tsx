@@ -194,11 +194,11 @@ export default function Home() {
               <p className="text-xs tracking-[0.3em] text-brand-red uppercase">Quality Bikes</p>
               <dl className="mt-4 space-y-3 text-sm text-brand-text/80">
                 <div>
-                  <dt className="text-xs tracking-widest text-brand-text/50 uppercase">Dirección</dt>
+                  <dt className="text-xs tracking-widest text-brand-text/65 uppercase">Dirección</dt>
                   <dd className="mt-1">C. Comercio, Caracas 1080, Miranda</dd>
                 </div>
                 <div>
-                  <dt className="text-xs tracking-widest text-brand-text/50 uppercase">Horario</dt>
+                  <dt className="text-xs tracking-widest text-brand-text/65 uppercase">Horario</dt>
                   <dd className="mt-1">Lun–Vie · 8:00 am – 5:00 pm</dd>
                 </div>
               </dl>

@@ -74,7 +74,7 @@ export default function ProductCard({ product }: { product: Product }) {
           {product.octane && (
             <p className="mt-2 font-mono text-3xl leading-none tracking-tight text-brand-text">
               {product.octane}
-              <span className="ml-1.5 text-xs tracking-[0.15em] text-brand-text/50 uppercase">oct</span>
+              <span className="ml-1.5 text-xs tracking-[0.15em] text-brand-text/65 uppercase">oct</span>
             </p>
           )}
           <p className="mt-2 text-sm leading-relaxed text-brand-text/75">{product.summary}</p>

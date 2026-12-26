@@ -62,7 +62,7 @@ export default function BrandStats() {
             <dd className="font-display text-5xl tracking-wide text-brand-navy sm:text-6xl">
               <Counter target={stat.target} prefix={stat.prefix} />
             </dd>
-            <dt className="mt-3 text-xs tracking-[0.25em] text-brand-text/50 uppercase">
+            <dt className="mt-3 text-xs tracking-[0.25em] text-brand-text/65 uppercase">
               {stat.label}
             </dt>
           </div>

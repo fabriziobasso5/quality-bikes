@@ -75,7 +75,7 @@ export default function MotoGallery({ moto }: { moto: Motorcycle }) {
 
       {colorways && colorways.length > 1 && (
         <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-3">
-          <span className="font-mono text-[10px] tracking-[0.2em] text-brand-text/45 uppercase">
+          <span className="font-mono text-[10px] tracking-[0.2em] text-brand-text/65 uppercase">
             Color
           </span>
           <div className="flex items-center gap-2.5">
@@ -115,7 +115,7 @@ export default function MotoGallery({ moto }: { moto: Motorcycle }) {
       )}
 
       {srcs.length > 1 && colorway?.accessories && colorway.accessories.length > 0 && (
-        <p className="mt-3 font-mono text-[11px] leading-relaxed text-brand-text/50">
+        <p className="mt-3 font-mono text-[11px] leading-relaxed text-brand-text/65">
           Unidad fotografiada con {colorway.accessories.join(" · ")} — accesorios
           opcionales, consúltanos para montarlos.
         </p>

@@ -93,7 +93,7 @@ export default function MobileMenu() {
           >
             Catálogo
             <span
-              className={`text-brand-text/40 transition-transform duration-200 ${catalogOpen ? "rotate-90" : ""}`}
+              className={`text-brand-text/60 transition-transform duration-200 ${catalogOpen ? "rotate-90" : ""}`}
             >
               →
             </span>
@@ -124,7 +124,7 @@ export default function MobileMenu() {
                         </span>
                       )}
                     </div>
-                    <p className="mt-2 text-[10px] tracking-widest text-brand-text/50 uppercase">
+                    <p className="mt-2 text-[10px] tracking-widest text-brand-text/65 uppercase">
                       {moto.brand}
                     </p>
                     <p className="font-display text-xs tracking-wide uppercase text-brand-text">

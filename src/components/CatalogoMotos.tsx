@@ -88,7 +88,7 @@ function Chip({
 
 function Separador({ label }: { label: string }) {
   return (
-    <span className="flex shrink-0 items-center gap-2 pl-2 font-mono text-[9px] tracking-[0.2em] text-brand-text/35 uppercase">
+    <span className="flex shrink-0 items-center gap-2 pl-2 font-mono text-[9px] tracking-[0.2em] text-brand-text/60 uppercase">
       <span aria-hidden className="h-4 w-px bg-black/10" />
       {label}
     </span>
@@ -127,7 +127,7 @@ function Tarjeta({ moto, origin }: { moto: Motorcycle; origin: BackTarget }) {
             {estadoLabels[estado]}
           </span>
         </div>
-        <p className="mt-3 font-mono text-[10px] tracking-[0.16em] text-brand-text/50 uppercase">
+        <p className="mt-3 font-mono text-[10px] tracking-[0.16em] text-brand-text/65 uppercase">
           {moto.brand}
         </p>
         <h3 className="mt-0.5 font-display text-[15px] leading-snug tracking-wide uppercase transition group-hover:text-brand-red sm:text-lg">
@@ -234,7 +234,7 @@ export default function CatalogoMotos({
               stroke="currentColor"
               strokeWidth="1.8"
               aria-hidden
-              className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-brand-text/40"
+              className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-brand-text/60"
             >
               <circle cx="11" cy="11" r="6.5" />
               <path d="m16 16 4.5 4.5" strokeLinecap="round" />
@@ -245,7 +245,7 @@ export default function CatalogoMotos({
               onChange={(e) => setTexto(e.target.value)}
               placeholder="Buscar marca o modelo"
               enterKeyHint="search"
-              className="w-full rounded-full border border-black/12 bg-white py-2 pr-3 pl-9 text-[16px] text-brand-text placeholder:text-brand-text/40 focus:border-brand-navy focus:outline-none sm:text-sm"
+              className="w-full rounded-full border border-black/12 bg-white py-2 pr-3 pl-9 text-[16px] text-brand-text placeholder:text-brand-text/60 focus:border-brand-navy focus:outline-none sm:text-sm"
             />
           </label>
           <p className="shrink-0 font-mono text-xs text-brand-text/60" aria-live="polite">
@@ -304,7 +304,7 @@ export default function CatalogoMotos({
           <button
             type="button"
             onClick={limpiar}
-            className="mt-4 block w-full text-[11px] tracking-[0.14em] text-brand-text/50 uppercase hover:text-brand-red"
+            className="mt-4 block w-full text-[11px] tracking-[0.14em] text-brand-text/65 uppercase hover:text-brand-red"
           >
             Ver todas las motos
           </button>

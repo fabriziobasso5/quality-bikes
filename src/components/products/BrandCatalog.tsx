@@ -338,7 +338,7 @@ function OptionCard({
           {node.label}
         </p>
         <div className="mt-3 flex items-center justify-between gap-4">
-          <span className="text-[11px] font-medium tracking-widest text-brand-text/55 uppercase">
+          <span className="text-[11px] font-medium tracking-widest text-brand-text/65 uppercase">
             {node.count} {node.count === 1 ? "producto" : "productos"}
           </span>
           <span

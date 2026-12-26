@@ -71,7 +71,7 @@ export default function NosotrosPage() {
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
           </div>
-          <p className="mt-3 text-center font-mono text-xs tracking-[0.15em] text-brand-text/40 uppercase">
+          <p className="mt-3 text-center font-mono text-xs tracking-[0.15em] text-brand-text/60 uppercase">
             Caracas · Venezuela · desde 1981
           </p>
         </Reveal>

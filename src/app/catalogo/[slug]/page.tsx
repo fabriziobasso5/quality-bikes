@@ -62,7 +62,7 @@ export default async function MotoDetailPage({ params }: { params: Params }) {
     <div className="mx-auto max-w-7xl px-6 py-16">
       <DatosMoto moto={moto} />
       <BackLink className="mb-6" />
-      <nav className="mb-8 flex items-center gap-2 font-mono text-xs tracking-[0.08em] text-brand-text/60 uppercase">
+      <nav aria-label="Migas de pan" className="mb-8 flex items-center gap-2 font-mono text-xs tracking-[0.08em] text-brand-text/60 uppercase">
         <span aria-hidden className="text-brand-red">
           ›
         </span>
@@ -109,10 +109,10 @@ export default async function MotoDetailPage({ params }: { params: Params }) {
                   {stat.value}
                   {/* Sin dato oficial ("—") la unidad sobra */}
                   {stat.value !== "—" && (
-                    <span className="ml-1 text-sm text-brand-text/50 sm:text-base">{stat.unit}</span>
+                    <span className="ml-1 text-sm text-brand-text/65 sm:text-base">{stat.unit}</span>
                   )}
                 </p>
-                <p className="mt-2 font-mono text-[10px] tracking-[0.2em] text-brand-text/50 uppercase">
+                <p className="mt-2 font-mono text-[10px] tracking-[0.2em] text-brand-text/65 uppercase">
                   {stat.label}
                 </p>
               </div>
@@ -139,7 +139,7 @@ export default async function MotoDetailPage({ params }: { params: Params }) {
               ] as const
             ).map(([label, value]) => (
               <div key={label} className="flex items-baseline justify-between gap-6 py-3.5">
-                <dt className="font-mono text-[11px] tracking-[0.15em] text-brand-text/45 uppercase">
+                <dt className="font-mono text-[11px] tracking-[0.15em] text-brand-text/65 uppercase">
                   {label}
                 </dt>
                 <dd className="text-right font-mono text-sm">{value}</dd>

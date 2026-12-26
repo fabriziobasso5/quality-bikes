@@ -1,5 +1,6 @@
 "use client";
 
+import BotonComparar from "./BotonComparar";
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import Foto from "./Foto";
@@ -134,7 +135,7 @@ function Tarjeta({ moto, origin }: { moto: Motorcycle; origin: BackTarget }) {
           {moto.model}
         </h3>
       </Link>
-      <div className="mt-2 flex items-center justify-between gap-2">
+      <div className="mt-2 flex flex-wrap items-center justify-between gap-x-2 gap-y-1.5">
         <Link
           href={href}
           onClick={() => rememberBackTarget(href, origin)}
@@ -143,6 +144,7 @@ function Tarjeta({ moto, origin }: { moto: Motorcycle; origin: BackTarget }) {
         >
           Ver ficha →
         </Link>
+        <BotonComparar slug={moto.slug} label={label} corto className="order-last w-full text-[10px] tracking-[0.1em] text-brand-text/65 uppercase hover:text-brand-red sm:order-none sm:mr-auto sm:ml-3 sm:w-auto sm:text-[11px]" />
         <a
           href={buildWhatsAppLink(mensajeWhatsApp(moto))}
           target="_blank"

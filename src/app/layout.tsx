@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import BarraComparar from "@/components/BarraComparar";
 import {
   Space_Grotesk,
   Inter,
@@ -120,6 +121,7 @@ export default function RootLayout({
             <InstagramFloat />
             <WhatsAppFloat />
             <CartFloat />
+            <BarraComparar />
             <CustomCursor />
             <Medicion />
           </CartProvider>

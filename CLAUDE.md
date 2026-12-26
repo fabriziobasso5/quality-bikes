@@ -68,3 +68,10 @@ Cada moto lleva "Guardar ficha en PDF" (`BotonFichaPDF.tsx`): abre la impresión
 fotos reales y un QR a la ficha). Sin precio. La regla `@media print` de `globals.css` esconde lo
 demás solo donde existe `#hoja-pdf`. Para probarla: Playwright `page.pdf({ preferCSSPageSize: true })`
 y comprobar que sale UNA página.
+
+## El comparador (25 dic 2026)
+`/comparar` (`Comparador.tsx`): hasta tres motos lado a lado con los datos de la ficha y un botón
+que pide el precio de todas por WhatsApp, cada una con su enlace. Se eligen con "Comparar"
+(`BotonComparar.tsx`) en las tarjetas del inventario y en la ficha; la píldora fija de abajo
+(`BarraComparar.tsx`, en el layout) lleva al comparador. Lo elegido vive en el navegador del
+visitante (`comparar-store.ts`, localStorage `qb-comparar`). Sin precios. La página no se indexa.

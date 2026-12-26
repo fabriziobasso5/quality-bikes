@@ -10,6 +10,7 @@ import QuoteForm from "@/components/QuoteForm";
 import Magnetic from "@/components/Magnetic";
 import HojaPDF from "@/components/HojaPDF";
 import BotonFichaPDF from "@/components/BotonFichaPDF";
+import BotonComparar from "@/components/BotonComparar";
 import { Reveal, RevealGroup, RevealItem } from "@/components/Reveal";
 import { motorcycles, getMotoBySlug, mensajeWhatsApp } from "@/data/motorcycles";
 import { buildWhatsAppLink } from "@/lib/site-config";
@@ -158,6 +159,7 @@ export default async function MotoDetailPage({ params }: { params: Params }) {
                 Consultar por WhatsApp
               </a>
             </Magnetic>
+            <BotonComparar slug={moto.slug} label={label} className="rounded-full border border-black/15 px-6 py-3 text-sm tracking-widest text-brand-text/80 uppercase transition hover:border-brand-navy hover:text-brand-navy" />
             <BotonFichaPDF className="rounded-full border border-black/15 px-6 py-3 text-sm tracking-widest text-brand-text/80 uppercase transition hover:border-brand-navy hover:text-brand-navy" />
           </div>
         </div>

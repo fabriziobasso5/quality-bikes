@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import Foto from "@/components/Foto";
 import Eyebrow from "@/components/Eyebrow";
@@ -83,6 +84,15 @@ export default function NosotrosPage() {
         animación larga— y era lo que más pesaba en la primera impresión. Aquí
         acompaña al relato de la casa y lo ve quien ha entrado a conocerla. */}
     <ExplodedHero />
+    {/* Quien llegó hasta aquí ya conoce la casa: lo siguiente es ver las motos o venir. */}
+    <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-center gap-4 px-6 py-16">
+      <Link href="/catalogo/inventario" className="rounded-full bg-brand-navy px-8 py-3 text-sm tracking-widest text-brand-bg uppercase transition hover:bg-brand-navy-soft">
+        Ver las motos
+      </Link>
+      <Link href="/contacto" className="rounded-full border border-brand-navy/30 px-8 py-3 text-sm tracking-widest text-brand-navy uppercase transition hover:bg-brand-navy hover:text-white">
+        Visítanos
+      </Link>
+    </div>
     </>
   );
 }

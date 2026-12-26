@@ -699,5 +699,7 @@ export function getMotoBySlug(slug: string) {
 export function mensajeWhatsApp(m: Motorcycle) {
   const estado = { nueva: "nueva disponible", usada: "usada disponible", "proximo-arribo": "(próximo arribo)" }[estadoDe(m)];
   // El enlace va al final: quien atiende abre la ficha exacta (hay modelos repetidos con otro año o estado).
-  return `Hola, me interesa la ${m.brand} ${m.model}${m.year ? ` ${m.year}` : ""} ${estado} en Quality Bikes.\n${siteConfig.url}/catalogo/${m.slug}`;
+  // Si todavía no llegó, el mensaje ya pide lo que el cliente quiere saber: cuándo llega.
+  const pregunta = estadoDe(m) === "proximo-arribo" ? " ¿Me avisan cuando llegue y la fecha estimada?" : "";
+  return `Hola, me interesa la ${m.brand} ${m.model}${m.year ? ` ${m.year}` : ""} ${estado} en Quality Bikes.${pregunta}\n${siteConfig.url}/catalogo/${m.slug}`;
 }

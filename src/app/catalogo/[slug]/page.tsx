@@ -159,7 +159,7 @@ export default async function MotoDetailPage({ params }: { params: Params }) {
                 rel="noopener noreferrer"
                 className="inline-block rounded-full bg-brand-navy px-8 py-3 text-sm tracking-widest text-brand-bg uppercase transition hover:bg-brand-navy-soft"
               >
-                Consultar por WhatsApp
+                {moto.availability === "proximo-arribo" ? "Avísame cuando llegue" : "Consultar por WhatsApp"}
               </a>
             </Magnetic>
             <BotonComparar slug={moto.slug} label={label} className="rounded-full border border-black/15 px-6 py-3 text-sm tracking-widest text-brand-text/80 uppercase transition hover:border-brand-navy hover:text-brand-navy" />

@@ -14,6 +14,8 @@ import BotonComparar from "@/components/BotonComparar";
 import { Reveal, RevealGroup, RevealItem } from "@/components/Reveal";
 import { motorcycles, getMotoBySlug, mensajeWhatsApp } from "@/data/motorcycles";
 import { buildWhatsAppLink } from "@/lib/site-config";
+import { WhatsAppDePagina } from "@/lib/whatsapp-pagina";
+import BotonCompartir from "@/components/BotonCompartir";
 import { shareMetadata } from "@/lib/og";
 
 type Params = Promise<{ slug: string }>;
@@ -75,6 +77,7 @@ export default async function MotoDetailPage({ params }: { params: Params }) {
   return (
     <div className="mx-auto max-w-7xl px-6 py-16">
       <DatosMoto moto={moto} />
+      <WhatsAppDePagina href={buildWhatsAppLink(mensajeWhatsApp(moto))} />
       <BackLink className="mb-6" />
       <nav aria-label="Migas de pan" className="mb-8 flex items-center gap-2 font-mono text-xs tracking-[0.08em] text-brand-text/60 uppercase">
         <span aria-hidden className="text-brand-red">
@@ -160,6 +163,7 @@ export default async function MotoDetailPage({ params }: { params: Params }) {
               </a>
             </Magnetic>
             <BotonComparar slug={moto.slug} label={label} className="rounded-full border border-black/15 px-6 py-3 text-sm tracking-widest text-brand-text/80 uppercase transition hover:border-brand-navy hover:text-brand-navy" />
+            <BotonCompartir titulo={`${label}${moto.year ? ` ${moto.year}` : ""} | Quality Bikes`} className="rounded-full border border-black/15 px-6 py-3 text-sm tracking-widest text-brand-text/80 uppercase transition hover:border-brand-navy hover:text-brand-navy" />
             <BotonFichaPDF className="rounded-full border border-black/15 px-6 py-3 text-sm tracking-widest text-brand-text/80 uppercase transition hover:border-brand-navy hover:text-brand-navy" />
           </div>
         </div>

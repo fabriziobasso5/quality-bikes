@@ -134,6 +134,12 @@ function Tarjeta({ moto, origin }: { moto: Motorcycle; origin: BackTarget }) {
         <h3 className="mt-0.5 font-display text-[15px] leading-snug tracking-wide uppercase transition group-hover:text-brand-red sm:text-lg">
           {moto.model}
         </h3>
+        {/* Año y cilindrada: hay modelos repetidos (dos F 800 GS) y sin esto no se distinguen. */}
+        {(moto.year || moto.cc) && (
+          <p className="mt-1 font-mono text-[10px] tracking-[0.12em] text-brand-text/60 sm:text-[11px]">
+            {[moto.year, moto.cc ? `${moto.cc} cc` : null].filter(Boolean).join(" · ")}
+          </p>
+        )}
       </Link>
       <div className="mt-2 flex flex-wrap items-center justify-between gap-x-2 gap-y-1.5">
         <Link

@@ -115,7 +115,9 @@ export default function Header() {
           descendiente de este div, necesita poder desbordar hacia abajo. */}
       <div className="relative bg-[#0d0f11]">
         <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
-          <FondoCarbono priority />
+          {/* En el teléfono la barra es una franja fina: basta la textura de 640 px (antes bajaba
+              la de 1600 por la pantalla de alta densidad y era lo que más tardaba de la página). */}
+          <FondoCarbono priority sizes="(max-width: 640px) 54vw, (max-width: 1024px) 70vw, 100vw" />
         </div>
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-black/55" />
         <div

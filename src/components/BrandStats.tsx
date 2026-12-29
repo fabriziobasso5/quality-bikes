@@ -10,14 +10,23 @@ function Counter({ target, prefix = "" }: { target: number; prefix?: string }) {
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true, margin: "-80px" });
   const reduced = useReducedMotion();
-  const [value, setValue] = useState(0);
+  // Empieza en la cifra real: así el HTML que lee Google (o quien no carga
+  // la animación) trae el número final y no un 0. Solo si la franja está aún
+  // por debajo de la pantalla se pone a 0, sin que se vea, para contar al llegar.
+  const [value, setValue] = useState(target);
+  const contar = useRef(false);
 
   useEffect(() => {
-    if (!inView) return;
-    if (reduced) {
-      setValue(target);
-      return;
+    const el = ref.current;
+    if (!el || reduced) return;
+    if (el.getBoundingClientRect().top > window.innerHeight) {
+      contar.current = true;
+      setValue(0);
     }
+  }, [reduced]);
+
+  useEffect(() => {
+    if (!inView || !contar.current) return;
     let raf = 0;
     const start = performance.now();
     const tick = (now: number) => {
@@ -28,7 +37,7 @@ function Counter({ target, prefix = "" }: { target: number; prefix?: string }) {
     };
     raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);
-  }, [inView, reduced, target]);
+  }, [inView, target]);
 
   return (
     <span ref={ref}>

@@ -1,12 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import BarraComparar from "@/components/BarraComparar";
-import {
-  Space_Grotesk,
-  Inter,
-  Space_Mono,
-  Cormorant_Garamond,
-  Montserrat,
-} from "next/font/google";
+// Fonts live in ./fonts (latin subset) and load with next/font/local since
+// 29 Dec 2026: with next/font/google every build downloaded them from Google
+// and a failed download failed the whole deploy. Do not go back.
+import localFont from "next/font/local";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -22,38 +19,50 @@ import { siteConfig } from "@/lib/site-config";
 import { withBasePath } from "@/lib/base-path";
 import { shareMetadata } from "@/lib/og";
 
-const spaceGrotesk = Space_Grotesk({
+const spaceGrotesk = localFont({
+  src: "./fonts/space-grotesk-latin.woff2",
   variable: "--font-space-grotesk",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  weight: "300 700",
+  style: "normal",
+  display: "swap",
 });
 
-const inter = Inter({
+const inter = localFont({
+  src: "./fonts/inter-latin.woff2",
   variable: "--font-inter",
-  subsets: ["latin"],
+  weight: "100 900",
+  style: "normal",
+  display: "swap",
 });
 
-const spaceMono = Space_Mono({
+const spaceMono = localFont({
+  src: [
+    { path: "./fonts/space-mono-400-latin.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/space-mono-700-latin.woff2", weight: "700", style: "normal" },
+  ],
   variable: "--font-space-mono",
-  subsets: ["latin"],
-  weight: ["400", "700"],
+  display: "swap",
 });
 
 // Eslogan de la casa (portada y Nosotros): serif itálica de lujo, legible a
 // cualquier tamaño — sustituye a las caligrafías Beau Rivage y Alex Brush.
-const cormorant = Cormorant_Garamond({
+const cormorant = localFont({
+  src: "./fonts/cormorant-garamond-italic-latin.woff2",
   variable: "--font-slogan",
-  subsets: ["latin"],
-  weight: ["500", "600"],
+  weight: "300 700",
   style: "italic",
+  display: "swap",
+  adjustFontFallback: "Times New Roman",
 });
 
 // Título de la portada: sans geométrica moderna (elegida como equivalente de
 // licencia limpia a "Moderne Sans") — solo para la marca grande del hero.
-const montserrat = Montserrat({
+const montserrat = localFont({
+  src: "./fonts/montserrat-latin.woff2",
   variable: "--font-title-sans",
-  subsets: ["latin"],
-  weight: ["400", "500"],
+  weight: "100 900",
+  style: "normal",
+  display: "swap",
 });
 
 export const viewport: Viewport = {

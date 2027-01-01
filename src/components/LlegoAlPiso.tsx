@@ -66,7 +66,7 @@ export default function LlegoAlPiso({ motos }: { motos: MotoAsiento[] }) {
         <div>
           <div className="flex items-baseline justify-between gap-4">
             <label htmlFor="estatura" className="font-mono text-[11px] tracking-[0.15em] text-brand-text/70 uppercase">
-              Su estatura
+              Tu estatura
             </label>
             <output htmlFor="estatura" className="font-mono text-3xl tracking-tight sm:text-4xl">
               {enMetros(estatura)}
@@ -107,10 +107,10 @@ export default function LlegoAlPiso({ motos }: { motos: MotoAsiento[] }) {
           />
           <p id="entrepierna-nota" className="mt-3 text-sm leading-relaxed text-brand-text/70">
             {vacia
-              ? `Calculada por su estatura: ${calculada} cm. Si la sabe, escríbala: se mide del piso a la entrepierna, descalzo.`
+              ? `Calculada por tu estatura: ${calculada} cm. Si la sabes, escríbela: se mide del piso a la entrepierna, descalzo.`
               : valida
-                ? "Usamos la entrepierna que escribió."
-                : `Escriba un número entre ${ENTREPIERNA_MIN} y ${ENTREPIERNA_MAX}. Mientras tanto usamos la calculada: ${calculada} cm.`}
+                ? "Usamos la entrepierna que escribiste."
+                : `Escribe un número entre ${ENTREPIERNA_MIN} y ${ENTREPIERNA_MAX}. Mientras tanto usamos la calculada: ${calculada} cm.`}
           </p>
           {!vacia && (
             <button
@@ -125,7 +125,7 @@ export default function LlegoAlPiso({ motos }: { motos: MotoAsiento[] }) {
       </div>
 
       <h2 aria-live="polite" className="mt-12 max-w-3xl font-display text-2xl leading-snug tracking-wide sm:text-3xl">
-        De {motos.length} motos, {buenas.length} {buenas.length === 1 ? "le queda bien" : "le quedan bien"} y en {planas} apoya los pies planos.
+        De {motos.length} motos, {buenas.length} {buenas.length === 1 ? "te queda bien" : "te quedan bien"} y en {planas} apoyas los pies planos.
       </h2>
 
       <label className="mt-5 inline-flex min-h-11 cursor-pointer items-center gap-3 text-[15px]">
@@ -142,7 +142,7 @@ export default function LlegoAlPiso({ motos }: { motos: MotoAsiento[] }) {
         ))}
         <li className="flex items-center gap-2">
           <span aria-hidden className="h-4 border-l-2 border-dashed border-brand-navy" />
-          Su alcance con botas: {enCm(alcance)}
+          Tu alcance con botas: {enCm(alcance)}
         </li>
       </ul>
 
@@ -202,17 +202,17 @@ export default function LlegoAlPiso({ motos }: { motos: MotoAsiento[] }) {
           );
         })}
       </ul>
-      {visibles.length === 0 && <p className="mt-6 border-y border-black/10 py-8 text-brand-text/70">Con esa medida ninguna le queda bien con el asiento de serie. Muchas admiten asiento bajo: pregúntenos.</p>}
+      {visibles.length === 0 && <p className="mt-6 border-y border-black/10 py-8 text-brand-text/70">Con esa medida ninguna te queda bien con el asiento de serie. Muchas admiten asiento bajo: pregúntanos.</p>}
 
       <section className="mt-14 rounded-2xl bg-brand-text px-6 py-10 text-white sm:px-10 sm:py-12">
         <p className="max-w-2xl font-display text-xl leading-snug tracking-wide sm:text-2xl">
           {!masAlta
-            ? "Con el asiento de serie ninguna le queda bien, pero muchas motos admiten asiento bajo. Escríbanos y lo vemos con usted."
+            ? "Con el asiento de serie ninguna te queda bien, pero muchas motos admiten asiento bajo. Escríbenos y lo vemos contigo."
             : masAlta.enTienda
-              ? `La más alta que le queda bien es la ${nombre(masAlta)}. Venga a sentarse en ella: es la única prueba que no falla.`
+              ? `La más alta que te queda bien es la ${nombre(masAlta)}. Ven a sentarte en ella: es la única prueba que no falla.`
               : probar
-                ? `La más alta que le queda bien es la ${nombre(masAlta)}, que está por llegar. De las que ya están en la tienda, es la ${nombre(probar)}. Venga a sentarse en ella: es la única prueba que no falla.`
-                : `La más alta que le queda bien es la ${nombre(masAlta)}, que está por llegar. Le avisamos para que venga a sentarse en ella: es la única prueba que no falla.`}
+                ? `La más alta que te queda bien es la ${nombre(masAlta)}, que está por llegar. De las que ya están en la tienda, es la ${nombre(probar)}. Ven a sentarte en ella: es la única prueba que no falla.`
+                : `La más alta que te queda bien es la ${nombre(masAlta)}, que está por llegar. Te avisamos para que vengas a sentarte en ella: es la única prueba que no falla.`}
         </p>
         <a
           href={buildWhatsAppLink(mensaje)}
@@ -220,14 +220,14 @@ export default function LlegoAlPiso({ motos }: { motos: MotoAsiento[] }) {
           rel="noopener noreferrer"
           className="mt-7 inline-flex min-h-12 items-center justify-center rounded-full bg-white px-8 text-xs font-medium tracking-widest text-brand-text uppercase transition hover:bg-white/85"
         >
-          {probar ? "Quiero probarla" : masAlta ? "Avísenme cuando llegue" : "Pedir consejo"}
+          {probar ? "Quiero probarla" : masAlta ? "Avísame cuando llegue" : "Pedir consejo"}
         </a>
       </section>
 
       <p className="mt-10 max-w-3xl text-sm leading-relaxed text-brand-text/70">
-        <strong className="font-medium text-brand-text">Cómo se calcula.</strong> El resultado es aproximado. Se compara la altura del asiento que publica cada fábrica con su
-        entrepierna más 3 cm de suela de bota. Si no da la entrepierna, se toma el 45 % de la estatura, que es el promedio. Es una guía: el ancho del asiento, la suspensión y el
-        peso del piloto cambian el resultado, y muchas motos admiten asiento bajo. La prueba definitiva es sentarse en la moto.
+        <strong className="font-medium text-brand-text">Cómo se calcula.</strong> El resultado es aproximado. Se compara la altura del asiento que publica cada fábrica con tu
+        entrepierna más 3 cm de suela de bota. Si no pones la entrepierna, se toma el 45 % de la estatura, que es el promedio. Es una guía: el ancho del asiento, la suspensión y el
+        peso del piloto cambian el resultado, y muchas motos admiten asiento bajo. La prueba definitiva es sentarte en la moto.
       </p>
     </>
   );

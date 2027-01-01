@@ -8,7 +8,7 @@ import { shareMetadata } from "@/lib/og";
 
 const title = "¿Llego al piso? Altura de asiento de cada moto";
 const description =
-  "Ponga su estatura y vea, moto por moto, cómo apoya los pies estando parado: pies planos, media planta o puntas. Quality Bikes, Caracas.";
+  "Pon tu estatura y mira, moto por moto, cómo apoyas los pies estando parado: pies planos, media planta o puntas. Quality Bikes, Caracas.";
 
 export const metadata: Metadata = {
   title,
@@ -22,7 +22,7 @@ export default function LlegoAlPisoPage() {
       <BackLink className="mb-6" fallbackHref="/catalogo/inventario" />
       <Eyebrow>A tu medida</Eyebrow>
       <h1 className="mt-2 font-display text-4xl tracking-wide uppercase sm:text-5xl">¿Llego al piso?</h1>
-      <p className="mt-4 max-w-xl text-brand-text/70">Ponga su estatura y vea, moto por moto, cómo apoya los pies estando parado.</p>
+      <p className="mt-4 max-w-xl text-brand-text/70">Pon tu estatura y mira, moto por moto, cómo apoyas los pies estando parado.</p>
       <LlegoAlPiso motos={motosPorAsiento(motorcycles)} />
     </div>
   );

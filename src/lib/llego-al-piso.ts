@@ -1,6 +1,6 @@
 import { estadoDe, estadoLabels, tipoDe, tipoLabels, type Motorcycle } from "@/data/motorcycles";
 
-/** Todo lo que se mide va en milímetros enteros: así "justo a su medida" no depende de decimales. */
+/** Todo lo que se mide va en milímetros enteros: así "justo a tu medida" no depende de decimales. */
 export const SUELA_CM = 3;
 export const ENTREPIERNA_MIN = 60;
 export const ENTREPIERNA_MAX = 100;
@@ -67,4 +67,4 @@ const coma = (n: number) => String(n).replace(".", ",");
 export const enMetros = (cm: number) => `${(cm / 100).toFixed(2).replace(".", ",")} m`;
 export const enCm = (mm: number) => `${coma(Math.abs(mm) / 10)} cm`;
 export const textoSobra = (sobraMm: number) =>
-  sobraMm === 0 ? "justo a su medida" : `${sobraMm > 0 ? "le sobran" : "le faltan"} ${enCm(sobraMm)}`;
+  sobraMm === 0 ? "justo a tu medida" : `${sobraMm > 0 ? "te sobran" : "te faltan"} ${enCm(sobraMm)}`;

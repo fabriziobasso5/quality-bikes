@@ -184,7 +184,7 @@ export default function LlegoAlPiso({ motos }: { motos: MotoAsiento[] }) {
                     className="absolute -inset-y-1.5 border-l-2 border-dashed border-brand-navy motion-safe:transition-[left] motion-safe:duration-150"
                     style={{ left: `min(${enEscala(alcance)}, calc(100% - 2px))` }}
                   />
-                  <span className="absolute inset-y-0 left-2 flex items-center font-mono text-[12px] font-bold whitespace-nowrap text-brand-text">{m.asientoMm} mm</span>
+                  <span className="absolute inset-y-0 left-1 flex items-center font-mono text-[10px] sm:left-2 sm:text-[12px] font-bold whitespace-nowrap text-brand-text">{m.asientoMm} mm</span>
                 </div>
                 <p className="mt-2.5 text-sm">
                   {/* El gris de "Muy alta" no se lee como texto: se oscurece solo en la palabra. */}

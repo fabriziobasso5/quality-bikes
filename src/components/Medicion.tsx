@@ -21,7 +21,7 @@ export default function Medicion() {
 
   useEffect(() => {
     anotar(ruta);
-    const configurador = /^\/encuentra-tu-moto(\/|$)/.test(ruta) ? "encuentra-tu-moto" : null;
+    const configurador = /^\/(encuentra-tu-moto|llego-al-piso)(\/|$)/.exec(ruta)?.[1] ?? null;
     let usado = false;
     const alTocar = (e: MouseEvent) => {
       const el = e.target instanceof Element ? e.target : null;

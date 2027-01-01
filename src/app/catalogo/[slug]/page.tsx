@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { DatosMoto } from "@/components/DatosEstructurados";
 import BackLink from "@/components/BackLink";
@@ -141,6 +142,11 @@ export default async function MotoDetailPage({ params }: { params: Params }) {
               <div key={label} className="flex items-baseline justify-between gap-6 py-3.5">
                 <dt className="font-mono text-[11px] tracking-[0.15em] text-brand-text/65 uppercase">
                   {label}
+                  {label === "Altura de asiento" && (
+                    <Link href="/llego-al-piso" className="ml-3 tracking-normal whitespace-nowrap text-brand-navy normal-case underline underline-offset-4 hover:text-brand-red">
+                      ¿Llego al piso?
+                    </Link>
+                  )}
                 </dt>
                 <dd className="text-right font-mono text-sm">{value}</dd>
               </div>

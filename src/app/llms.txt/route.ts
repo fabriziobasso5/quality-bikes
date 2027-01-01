@@ -26,6 +26,7 @@ export function GET() {
     "## Páginas principales",
     `- [Inventario completo](${u("/catalogo/inventario")})`,
     `- [Encuentra tu moto](${u("/encuentra-tu-moto")}): tres preguntas para recomendar una moto`,
+    `- [¿Llego al piso?](${u("/llego-al-piso")}): altura de asiento de cada moto según la estatura del piloto`,
     `- [Productos](${u("/productos")}): gasolinas de competencia, aditivos, aceites y cauchos`,
     `- [Nosotros](${u("/nosotros")})`,
     `- [Contacto](${u("/contacto")})`,

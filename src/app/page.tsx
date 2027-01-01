@@ -42,6 +42,21 @@ export default function Home() {
             Encuentra tu moto →
           </Link>
         </div>
+        {/* La otra duda de siempre antes de elegir: la altura del asiento. */}
+        <div className="mx-auto max-w-7xl px-6">
+          <div className="flex flex-col gap-6 border-t border-black/10 py-10 sm:flex-row sm:items-center sm:justify-between sm:py-12">
+            <div>
+              <h2 className="font-display text-2xl tracking-wide uppercase sm:text-3xl">¿Llego al piso?</h2>
+              <p className="mt-2 text-brand-text/70">Pon tu estatura y mira cómo apoyas los pies en cada moto.</p>
+            </div>
+            <Link
+              href="/llego-al-piso"
+              className="inline-flex min-h-12 shrink-0 items-center justify-center rounded-full border border-brand-navy/40 px-8 text-xs font-medium tracking-widest text-brand-navy uppercase transition hover:border-brand-navy"
+            >
+              Ver a cuáles llego →
+            </Link>
+          </div>
+        </div>
       </section>
 
       {/* Catálogo: todas las motos en tarjetas compactas con filtros por

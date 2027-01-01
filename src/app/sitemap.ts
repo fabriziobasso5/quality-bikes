@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: base, lastModified, changeFrequency: "weekly", priority: 1 },
     { url: `${base}/catalogo/inventario`, lastModified, changeFrequency: "weekly", priority: 0.9 },
     { url: `${base}/encuentra-tu-moto`, lastModified, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/llego-al-piso`, lastModified, changeFrequency: "weekly", priority: 0.8 },
     { url: `${base}/productos`, lastModified, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/nosotros`, lastModified, changeFrequency: "yearly", priority: 0.6 },
     { url: `${base}/contacto`, lastModified, changeFrequency: "yearly", priority: 0.7 },
